@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DermaGlow Skin Care Hospital</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #f7f9fb;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+      url('https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=1600&q=80');
+      background-size: cover;
+      background-position: center;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+      padding: 20px;
+    }
+
+    nav {
+      position: fixed;
+      width: 100%;
+      top: 0;
+      left: 0;
+      padding: 18px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(255,255,255,0.12);
+      backdrop-filter: blur(10px);
+      z-index: 999;
+    }
+
+    nav h1 {
+      color: white;
+      font-size: 28px;
+      font-weight: 700;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 28px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: white;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #ffd6d6;
+    }
+
+    .hero h2 {
+      font-size: 64px;
+      margin-bottom: 20px;
+      max-width: 900px;
+    }
+
+    .hero p {
+      font-size: 20px;
+      max-width: 700px;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 32px;
+      background: #ff6b81;
+      color: white;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+    }
+
+    .btn:hover {
+      background: #ff4966;
+      transform: translateY(-2px);
+    }
+
+    section {
+      padding: 90px 8%;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .section-title h2 {
+      font-size: 42px;
+      color: #111;
+      margin-bottom: 10px;
+    }
+
+    .section-title p {
+      color: #666;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 240px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 25px;
+    }
+
+    .card-content h3 {
+      margin-bottom: 12px;
+      color: #111;
+    }
+
+    .about {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 50px;
+      align-items: center;
+    }
+
+    .about img {
+      width: 100%;
+      border-radius: 24px;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+    }
+
+    .about-text h2 {
+      font-size: 42px;
+      margin-bottom: 20px;
+    }
+
+    .stats {
+      background: linear-gradient(135deg,#ff6b81,#ff8fa3);
+      color: white;
+      border-radius: 25px;
+      padding: 60px 30px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+      gap: 30px;
+      text-align: center;
+    }
+
+    .stats h3 {
+      font-size: 48px;
+    }
+
+    .testimonial {
+      background: white;
+      border-radius: 24px;
+      padding: 35px;
+      max-width: 850px;
+      margin: auto;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+      text-align: center;
+    }
+
+    .testimonial img {
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 20px;
+    }
+
+    .cta {
+      background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+      url('https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1600&q=80');
+      background-size: cover;
+      background-position: center;
+      border-radius: 28px;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .cta h2 {
+      font-size: 48px;
+      margin-bottom: 20px;
+    }
+
+    footer {
+      background: #111;
+      color: #ddd;
+      text-align: center;
+      padding: 35px 20px;
+      margin-top: 50px;
+    }
+
+    @media(max-width:768px) {
+      .hero h2 {
+        font-size: 42px;
+      }
+
+      nav ul {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <h1>DermaGlow</h1>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <header>
+    <div class="hero">
+      <h2>Healthy Skin Begins With Expert Care</h2>
+      <p>Advanced dermatology treatments, premium skin care products, and experienced specialists dedicated to restoring your confidence naturally.</p>
+      <a href="#contact" class="btn">Book Consultation</a>
+    </div>
+  </header>
+
+  <section id="services">
+    <div class="section-title">
+      <h2>Our Treatments</h2>
+      <p>Trusted by thousands of patients for acne treatment, anti-aging therapy, laser care, pigmentation solutions, and advanced skin rejuvenation.</p>
+    </div>
+
+    <div class="services">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=900&q=80" alt="Skin Treatment">
+        <div class="card-content">
+          <h3>Acne & Scar Removal</h3>
+          <p>Clinically proven treatments for acne reduction, scar healing, and smoother healthy skin.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=900&q=80" alt="Skin Care Products">
+        <div class="card-content">
+          <h3>Premium Skin Products</h3>
+          <p>Dermatologist-approved creams, serums, and hydration products suitable for all skin types.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1559599101-f09722fb4948?auto=format&fit=crop&w=900&q=80" alt="Laser Therapy">
+        <div class="card-content">
+          <h3>Laser & Glow Therapy</h3>
+          <p>Modern laser treatments designed for pigmentation correction and radiant youthful skin.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="about">
+      <img src="https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=1200&q=80" alt="Dermatology Hospital">
+
+      <div class="about-text">
+        <h2>Trusted Dermatology Experts</h2>
+        <p>
+          At DermaGlow Skin Care Hospital, we combine modern technology with personalized patient care. Our experienced dermatologists and skin specialists provide advanced solutions for acne, eczema, pigmentation, anti-aging, hair loss, and sensitive skin conditions.
+        </p>
+        <br>
+        <p>
+          We believe every individual deserves confidence and healthy glowing skin. That’s why our treatments focus on safe procedures, visible results, and long-term care.
+        </p>
+        <br>
+        <a href="#contact" class="btn">Explore Treatments</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="stats">
+      <div>
+        <h3>15K+</h3>
+        <p>Happy Patients</p>
+      </div>
+
+      <div>
+        <h3>12+</h3>
+        <p>Years Experience</p>
+      </div>
+
+      <div>
+        <h3>98%</h3>
+        <p>Positive Results</p>
+      </div>
+
+      <div>
+        <h3>24/7</h3>
+        <p>Patient Support</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="section-title">
+      <h2>Patient Reviews</h2>
+      <p>Real stories from people who transformed their skin and confidence with DermaGlow.</p>
+    </div>
+
+    <div class="testimonial">
+      <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Patient">
+      <p>
+        “I struggled with acne scars for years. After just a few sessions at DermaGlow, my skin improved dramatically. The doctors are professional, caring, and the products actually work.”
+      </p>
+      <br>
+      <h4>— Priya Sharma</h4>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="cta">
+      <h2>Reveal Your Natural Glow</h2>
+      <p>Schedule a consultation today and take the first step toward healthier skin.</p>
+      <br><br>
+      <a href="#" class="btn">Book Appointment</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 DermaGlow Skin Care Hospital | Advanced Dermatology & Skin Wellness</p>
+  </footer>
+
+</body>
+</html>
